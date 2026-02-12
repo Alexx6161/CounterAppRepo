@@ -1,0 +1,154 @@
+:root {
+  font-family: Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f4f4f4;
+  color: #111;
+}
+
+main {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.panel {
+  width: min(420px, 95vw);
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #d9d9d9;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1,
+h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+label {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid #b7b7b7;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.button-row {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-top: 0.8rem;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+button.primary {
+  background: #0f62fe;
+  color: #fff;
+}
+
+button.secondary {
+  background: #ececec;
+  color: #222;
+}
+
+.message {
+  margin-top: 0.8rem;
+  min-height: 1.2rem;
+  font-size: 0.9rem;
+}
+
+.message.error {
+  color: #c1121f;
+}
+
+.message.success {
+  color: #1c7c36;
+}
+
+.users-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.8rem 0 1.1rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.users-list li {
+  padding: 0.6rem;
+  border-radius: 8px;
+  background: #f7f7f7;
+  border: 1px solid #d9d9d9;
+}
+
+.counter-screen {
+  background: #ffffff;
+}
+
+.counter-wrap {
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.counter-controls {
+  display: flex;
+  align-items: center;
+  gap: 1.3rem;
+}
+
+.counter-value {
+  font-size: clamp(2.5rem, 10vw, 5rem);
+  min-width: 9rem;
+  text-align: center;
+}
+
+.counter-btn {
+  width: 80px;
+  height: 80px;
+  border-radius: 14px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.counter-btn.decrement {
+  background: #d62828;
+}
+
+.counter-btn.increment {
+  background: #1d8f3c;
+}
+
+.toolbar {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+}
